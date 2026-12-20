@@ -1,6 +1,1 @@
-{
-  "code": 41,
-  "name": "1.0",
-  "apk": "https://raw.githubusercontent.com/raurk90-ship-it/sappo-app/main/S-app-o.apk",
-  "notes": "Fresh start at version 1.0\nNew Patch & Bug Fixes list in Settings > About"
-}
+{"code":42,"name":"1.1","apk":"https://raw.githubusercontent.com/raurk90-ship-it/sappo-app/main/S-app-o.apk","notes":"Tidier menu: Import / Export in one place, About, Check For Updates and Delete All Data at the bottom, new About layout with Patch & Bug Fixes at the very bottom."}
