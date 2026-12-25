@@ -1,1 +1,1 @@
-{"code": 114, "name": "2.4", "apk": "https://raw.githubusercontent.com/raurk90-ship-it/sappo-app/main/S-app-o.apk", "notes": "Passwords, Ship Mailbox and Phone Book: the same round + as in QR Codes, always at the bottom of the window."}
+{"code": 115, "name": "2.5", "apk": "https://raw.githubusercontent.com/raurk90-ship-it/sappo-app/main/S-app-o.apk", "notes": "Passwords, Ship Mailbox and Phone Book: the round + no longer sits on the Close button.\nClose is gone there: swipe the window down, use the back button or tap outside it."}
